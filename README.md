@@ -98,22 +98,22 @@ AICTE Accredited
 
 ---
 ## 📜 Research & Publications
-### Retinal Haemorrhage Detection using Splat Segmentation of Retinal Fundus Images
+**Retinal Haemorrhage Detection using Splat Segmentation of Retinal Fundus Images**
 - International Conference on Computing, Communication, Control, Kurale N.G., Vaidya M.V. — ICUBEA Pune, IEEE Xplore · Best Paper Award
 
-### Diabetic Retinopathy Analysis for Retinal Hemorrhage Detection Techniques using Retinal Fundus Image
+**Diabetic Retinopathy Analysis for Retinal Hemorrhage Detection Techniques using Retinal Fundus Image**
 - MM Bokare, NG Kurale, Solid State Technology 63 (5), 7000-7010
  
-### Leaf Disease Detection Using Image Processing Techniques - The Study.
+**Leaf Disease Detection Using Image Processing Techniques - The Study.**
 - N Kurale, N Kurale, MJ Santosh B., Journal of Emerging Technologies and Innovative Research
 
-### C Programming for Beginners
+**C Programming for Beginners**
 - Sankalp Publication
 
-### Google Cloud Arcade Facilitator Program 2025 (Cohort 2) 
+**Google Cloud Arcade Facilitator Program 2025 (Cohort 2)** 
 - Milestone 1
 
-### French Language Instructor
+**French Language Instructor**
 - Delivered French sessions to hotel management students using audio-visual methods.
 
 
