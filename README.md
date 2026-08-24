@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Nishigandha Kurale.
 
 <p align="center">
-  <b>Mid–Senior Platform Engineer | Former Site Reliability Engineer</b><br>
-  Cloud • Automation • Reliability • Networking • Distributed Systems
+  <b>Site Reliability Engineer</b><br>
+  SRE • DevOps • Cloud • Automation • Reliability • Networking • Distributed Systems
 </p>
 
 ---
@@ -15,8 +15,8 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 ## 🚀 About Me
 
 - 🔭 **Current Role:** Site Reliability Engineer
-- 🔭 **Roles:** SRE at Tidal Cloud (Mar 2026 - Present) & Crest Data (Feb 2022 - Mar 2026)
-- 💼 **Previous:** Assistant Professor — IT & CS at SSBES Institute (Jul 2019 - Jul 2021)
+- 🔭 **Roles:** SRE at Tidal Cloud (Feb 2022 - Present) & Crest Data  
+- 💼 **Previous:** Assistant Professor — IT & CS at SSBES Institute  
 - 🎯 **Mission:** Maintaining 99.9% uptime, cutting alert noise, and mentoring junior engineers
 - 🌍 **Open to:** SRE · DevOps · Cloud roles — based in India
 
@@ -69,6 +69,13 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 - Developed course materials and curriculum
 
 ---
+## 🎓 Education
+### **M.Tech in Information Technology**
+- S.G.G.S Autonomous College of Engineering, Nanded, India
+AICTE Accredited
+
+
+----
 
 ## 📜 Certifications 🎓
 
@@ -90,11 +97,29 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 - RHCSA (EX200)
 
 ---
+## 📜 Research & Publications
+### Retinal Haemorrhage Detection using Splat Segmentation of Retinal Fundus Images
+- International Conference on Computing, Communication, Control, Kurale N.G., Vaidya M.V. — ICUBEA Pune, IEEE Xplore · Best Paper Award
 
+### Diabetic Retinopathy Analysis for Retinal Hemorrhage Detection Techniques using Retinal Fundus Image
+- MM Bokare, NG Kurale, Solid State Technology 63 (5), 7000-7010
+ 
+### Leaf Disease Detection Using Image Processing Techniques - The Study.
+- N Kurale, N Kurale, MJ Santosh B., Journal of Emerging Technologies and Innovative Research
+
+### C Programming for Beginners
+- Sankalp Publication
+
+### Google Cloud Arcade Facilitator Program 2025 (Cohort 2) 
+- Milestone 1
+
+### French Language Instructor
+- Delivered French sessions to hotel management students using audio-visual methods.
+
+
+---
 
 ## 📊 GitHub Stats
-
-[![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Nishigandha-Kurale&show_icons=true&theme=radical)](https://github.com/Nishigandha-Kurale)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
@@ -102,8 +127,14 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 </p>
 
 ---
----
+## 📊 Languages
+**English:** Professional
+**Marathi:** Native
+**Hindi:** Fluent
+**Spanish:** Basic
+**Swedish:** Basic
 
+----
 
 
 ## 📫 Get in Touch
@@ -114,6 +145,10 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 - 🔗 **Credly:** https://www.credly.com/users/nishigandha-kurale/badges#credly
 - 🔗 **GoogleScholar:**  https://scholar.google.com/citations?user=FcEmMAIAAAAJ&hl=en
 - 🔗 **Medium:**  https://medium.com/@kuralenisha
+
+
+
+
 
 
 
