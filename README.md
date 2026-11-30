@@ -15,7 +15,7 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 ## 🚀 About Me
 
 - 🔭 **Current Role:** Site Reliability Engineer
-- 🔭 **Roles:** SRE at Tidal Cloud (Feb 2022 - Present) & Crest Data  
+- 🔭 **Roles:** SRE at Tidal Cloud  & Crest Data  
 - 💼 **Previous:** Assistant Professor — IT & CS at SSBES Institute  
 - 🎯 **Mission:** Maintaining 99.9% uptime, cutting alert noise, and mentoring junior engineers
 - 🌍 **Open to:** SRE · DevOps · Cloud roles — based in India
@@ -48,7 +48,7 @@ Site Reliability Engineer with 5 years operating large-scale SaaS infrastructure
 ## 💼 Experience
 
 ### **Site Reliability Engineer** — Tidal Cloud / Crest Data
-*Feb 2022 - Present*
+ 
 
 **Client: Netskope** 
 - Built AI-powered alert correlation system, eliminating manual Jira ticket creation
